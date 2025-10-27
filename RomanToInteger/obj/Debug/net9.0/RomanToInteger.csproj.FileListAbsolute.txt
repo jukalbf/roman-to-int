@@ -1,0 +1,15 @@
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\bin\Debug\net9.0\RomanToInteger.exe
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\bin\Debug\net9.0\RomanToInteger.deps.json
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\bin\Debug\net9.0\RomanToInteger.runtimeconfig.json
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\bin\Debug\net9.0\RomanToInteger.dll
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\bin\Debug\net9.0\RomanToInteger.pdb
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.AssemblyInfoInputs.cache
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.AssemblyInfo.cs
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.csproj.CoreCompileInputs.cache
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.sourcelink.json
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.dll
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\refint\RomanToInteger.dll
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.pdb
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\RomanToInteger.genruntimeconfig.cache
+C:\Users\Wellington\Documents\estudos-csharp\RomanToInteger\RomanToInteger\obj\Debug\net9.0\ref\RomanToInteger.dll
