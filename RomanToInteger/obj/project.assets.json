@@ -8,19 +8,19 @@
     "net9.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Wellington\\.nuget\\packages\\": {}
+    "/home/jukalbf/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Wellington\\Documents\\estudos-csharp\\RomanToInteger\\RomanToInteger\\RomanToInteger.csproj",
+      "projectUniqueName": "/mnt/HD/Estudos/leet-code/csharp/roman-to-int/RomanToInteger/RomanToInteger.csproj",
       "projectName": "RomanToInteger",
-      "projectPath": "C:\\Users\\Wellington\\Documents\\estudos-csharp\\RomanToInteger\\RomanToInteger\\RomanToInteger.csproj",
-      "packagesPath": "C:\\Users\\Wellington\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Wellington\\Documents\\estudos-csharp\\RomanToInteger\\RomanToInteger\\obj\\",
+      "projectPath": "/mnt/HD/Estudos/leet-code/csharp/roman-to-int/RomanToInteger/RomanToInteger.csproj",
+      "packagesPath": "/home/jukalbf/.nuget/packages/",
+      "outputPath": "/mnt/HD/Estudos/leet-code/csharp/roman-to-int/RomanToInteger/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Wellington\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/jukalbf/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -65,7 +65,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Users\\Wellington\\.dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/home/jukalbf/.dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

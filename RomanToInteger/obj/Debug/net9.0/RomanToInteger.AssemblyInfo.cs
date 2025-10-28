@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RomanToInteger")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52a0938152da5929610d71fe613c305a00214326")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70d087f76f6c785f70aa08be422ec537043d92d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("RomanToInteger")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RomanToInteger")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

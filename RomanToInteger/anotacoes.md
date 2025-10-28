@@ -1,5 +1,7 @@
 ﻿# Romano para inteiro
+
 ### Desafio:
+
 Receber um número romano(string) e converter em int.
 
 - `I` pode ser colocado antes de `V`(5) e `X`(10) pra fazer 4 ou 9.
@@ -15,11 +17,11 @@ Provavelmente vou precisar transformar `s` em array, e depois percorrer
 o array e ir verificando cada caractere. Crio uma variável pra ir
 somando os valores... talvez?
 
-Posso verificar o tamanho de `s` e baseado nisso fazer a verificação 
+Posso verificar o tamanho de `s` e baseado nisso fazer a verificação
 dos valores, mas como?
 
->[!NOTE] Nota:
->`I`, `X` e `C` podem ser usados até 4 vezes antes de começarem a ser usados como subtrações.
+> Nota
+> `I`, `X` e `C` podem ser usados até 4 vezes antes de começarem a ser usados como subtrações.
 
 Preciso verificar se o primeiro valor é menor que o segundo, e se for, preciso fazer a subtração.
 
@@ -27,8 +29,10 @@ Realmente, a única forma que eu vejo é verificar a quantidade que um mesmo alg
 (variável).
 
 ### MELHOR FORMA QUE ENCONTREI ATÉ O MOMENTO:
+
 Criar arrays com todos os algarismos:
-```csharp 
+
+```csharp
 char[] algarismos = new char[7] { 'I', 'V', 'X', 'L', 'C', 'D', 'M' }
 
 int[] valores = new int[7] { 1, 5, 10, 50, 100, 500, 1000 }
@@ -37,14 +41,17 @@ int[] valores = new int[7] { 1, 5, 10, 50, 100, 500, 1000 }
 assim eu meio que consigo "linkar" os dois dentro de um `for`
 
 **Lógica de soma e subtração:**
+
 - Soma: se o `char` atual for igual ao algarismo, soma + 1
 - Sub: se o próximo `char` é `==` ao próximo algarismo, diminui valor do index de `valores` do resultado.
 
 ## Dica do LeetCode:
-Aqui eles fala que o que pode facilitar é o uso de `Map`, mas... não sei se vale a pena eu quebrar minha lógica 
+
+Aqui eles fala que o que pode facilitar é o uso de `Map`, mas... não sei se vale a pena eu quebrar minha lógica
 atual pra testar isso...
 
 De qualquer forma, aqui ta o meu código com a minha lógica atual:
+
 ```csharp
 static int RomanToInt(string s)
 {
@@ -72,7 +79,7 @@ static int RomanToInt(string s)
     }
 
     Console.WriteLine(sum);
-            
+  
     return sum; 
 }
 ```
@@ -82,6 +89,7 @@ static int RomanToInt(string s)
 Deixa pra la, não consegui entender esse dica...
 
 ### Restrições:
+
 - `s.length` é no minimo 1 e no máximo 15
 - `s` pode ser apenas `["I", "V", "X", "L", "C", "D", "M"]`
 - É **garantia** que `s` é um numeral romano de `[1, 3999]`
